@@ -53,3 +53,5 @@ production:
   database: protospace_42554_production
   username: protospace_42554
   password: <%= ENV["PROTOSPACE_42554_DATABASE_PASSWORD"] %>
+  adapter: postgresql
+  url: <%= ENV['DATABASE_URL'] %>
